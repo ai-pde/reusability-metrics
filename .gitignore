@@ -1,0 +1,8 @@
+# results and caches
+/out/
+/config.json
+src/out/
+# Lean build output
+example/.lake/
+.lake/
+__pycache__/
